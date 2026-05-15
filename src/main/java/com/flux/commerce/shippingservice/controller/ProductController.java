@@ -14,7 +14,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/shipping-service/products")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "http://localhost:5173") // Allow React to talk to Java
+@CrossOrigin(origins = {"http://localhost:5173", "https://nutvalley-portal.vercel.app"})
 public class ProductController {
 
     private final ProductService productService;
